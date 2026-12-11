@@ -1,0 +1,21 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: recrafted-anytype_server_1
+      APP_PORT: 33010
+      PROXY_AUTH_ADD: "false"
+
+  server:
+    image: ghcr.io/grishy/any-sync-bundle:latest
+    container_name: recrafted-anytype_server_1
+    restart: on-failure
+    stop_grace_period: 120s
+    ports:
+      - "33010:33010"
+      - "33020:33020/udp"
+    environment:
+      ANY_SYNC_BUNDLE_INIT_EXTERNAL_ADDRS: "${DEVICE_DOMAIN_NAME:-umbrel.local}"
+    volumes:
+      - ${APP_DATA_DIR}/data:/data

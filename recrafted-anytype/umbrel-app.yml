@@ -1,0 +1,36 @@
+manifestVersion: 1
+id: "recrafted-anytype"
+name: "Anytype Sync"
+tagline: "Self-hosted Anytype sync node (any-sync-bundle)"
+category: "productivity"
+version: "1.0.0"
+port: 33010
+description: >-
+  Self-hosted Anytype synchronization server powered by any-sync-bundle,
+  combining the any-sync coordinator, sync nodes, filenode, consensusnode,
+  MongoDB, and Redis into a single lightweight container.
+
+  Official self-hosting docs: https://tech.anytype.io/how-to/self-hosting
+  Icon source: https://dashboardicons.com/icons/external/selfhst/anytype
+
+  Setup:
+  - After starting the app, locate the generated client-config.yml inside
+    your app data directory (umbrel/app-data/recrafted-anytype/data/client-config.yml).
+  - Import client-config.yml in your Anytype desktop or mobile app under
+    Network / Self-hosted settings.
+  - Exposes port 33010 (TCP/DRPC) and 33020 (UDP/QUIC).
+developer: "Anytype / grishy (packaged by reCrafted AI)"
+website: "https://tech.anytype.io/how-to/self-hosting"
+dependencies: []
+repo: "https://github.com/grishy/any-sync-bundle"
+support: "https://github.com/grishy/any-sync-bundle/issues"
+icon: "https://raw.githubusercontent.com/denysochek/umbrel-community-app-store/main/recrafted-anytype/icon.svg"
+gallery: []
+path: ""
+defaultPassword: ""
+submitter: "denysochek"
+submission: "https://github.com/denysochek/umbrel-community-app-store"
+releaseNotes: >-
+  - Initial release of Anytype self-hosted sync server for Umbrel
+  - Uses all-in-one ghcr.io/grishy/any-sync-bundle:latest
+  - Configured with TCP port 33010 and UDP port 33020
