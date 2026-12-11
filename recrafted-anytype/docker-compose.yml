@@ -90,7 +90,7 @@ services:
           if (!config || !tailscaleHost) return config;
           const cleanHost = tailscaleHost.trim().replace(/^https?:\/\//, '').replace(/\/.*$/, '');
           if (!cleanHost) return config;
-          return config.replace(/(\s*-\s*)([^\s:]+)(:33010|:33020)/g, '$1' + cleanHost + '$3');
+          return config.replace(/(\s*-\s*)([^\s:]+)(:33010|:33020)/g, function(m, p1, p2, p3) { return p1 + cleanHost + p3; });
         }
 
         function getDirSize(dir) {

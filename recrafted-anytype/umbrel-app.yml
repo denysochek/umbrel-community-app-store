@@ -3,7 +3,7 @@ id: "recrafted-anytype"
 name: "Anytype Sync"
 tagline: "Self-hosted Anytype sync node (any-sync-bundle)"
 category: "productivity"
-version: "1.2.1"
+version: "1.2.2"
 port: 8080
 description: >-
   Self-hosted Anytype synchronization server powered by any-sync-bundle,
