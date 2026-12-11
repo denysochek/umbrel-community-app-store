@@ -90,7 +90,7 @@ services:
           if (!config || !tailscaleHost) return config;
           const cleanHost = tailscaleHost.trim().replace(/^https?:\/\//, '').replace(/\/.*$/, '');
           if (!cleanHost) return config;
-          return config.replace(/(\s*-\s*)([^\s:]+)(:33010|:33020)/g, `$1${cleanHost}$3`);
+          return config.replace(/(\s*-\s*)([^\s:]+)(:33010|:33020)/g, '$1' + cleanHost + '$3');
         }
 
         function getDirSize(dir) {
@@ -635,7 +635,7 @@ services:
             if (!settings.pinHash || hashPin(pin) === settings.pinHash) {
               res.writeHead(200, {
                 'Content-Type': 'application/json',
-                'Set-Cookie': `anytype_auth=${settings.pinHash || ''}; Path=/; HttpOnly; SameSite=Lax`
+                'Set-Cookie': 'anytype_auth=' + (settings.pinHash || '') + '; Path=/; HttpOnly; SameSite=Lax'
               });
               return res.end(JSON.stringify({ ok: true }));
             }
