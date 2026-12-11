@@ -541,7 +541,7 @@ const HTML = `<!DOCTYPE html>
       <div style="margin-bottom:14px">
         <div class="stat-label" data-i18n="backupDirLabel">Тека для збереження бекапів</div>
         <div class="input-row">
-          <input type="text" id="backupDirInput" placeholder="/backups" />
+          <input type="text" id="backupDirInput" placeholder="/backups або /umbrel-home/AnySync-Backups" />
           <button class="btn-ghost" onclick="saveBackupSettings()" data-i18n="saveBtn">Зберегти</button>
         </div>
       </div>

@@ -30,5 +30,6 @@ services:
       - ${APP_DATA_DIR}/data:/data:ro
       - ${APP_DATA_DIR}/web-data:/web-data
       - ${APP_DATA_DIR}/backups:/backups
+      - ${UMBREL_ROOT}/home:/umbrel-home
     command: >
       sh -c "wget -qO /tmp/server.js https://raw.githubusercontent.com/denysochek/umbrel-community-app-store/main/recrafted-anytype-umbrel/server.js && node /tmp/server.js"
