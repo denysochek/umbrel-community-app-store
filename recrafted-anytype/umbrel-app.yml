@@ -3,7 +3,7 @@ id: "recrafted-anytype"
 name: "Anytype Sync"
 tagline: "Self-hosted Anytype sync node (any-sync-bundle)"
 category: "productivity"
-version: "1.1.0"
+version: "1.2.0"
 port: 8080
 description: >-
   Self-hosted Anytype synchronization server powered by any-sync-bundle,
@@ -31,7 +31,7 @@ defaultPassword: ""
 submitter: "denysochek"
 submission: "https://github.com/denysochek/umbrel-community-app-store"
 releaseNotes: >-
-  - Added Anytype-styled Web Dashboard (port 8080) with UK/EN localization
-  - Adaptive dark/light theme with manual toggle
-  - One-click client-config.yml download, copy, node status, and storage usage
-  - Uses all-in-one ghcr.io/grishy/any-sync-bundle:latest
+  - Added 6-digit PIN protection button in header
+  - Added QR code generation for client-config.yml
+  - Added Tailscale remote host override for client-config.yml
+  - Anytype-styled Web Dashboard (UK/EN, adaptive dark/light theme)
