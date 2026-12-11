@@ -1,5 +1,5 @@
 manifestVersion: 1
-id: "recrafted-anytype"
+id: "recrafted-anytype-umbrel"
 name: "Anytype Sync"
 tagline: "Self-hosted Anytype sync node (any-sync-bundle)"
 category: "productivity"
@@ -24,7 +24,7 @@ website: "https://tech.anytype.io/how-to/self-hosting"
 dependencies: []
 repo: "https://github.com/grishy/any-sync-bundle"
 support: "https://github.com/grishy/any-sync-bundle/issues"
-icon: "https://raw.githubusercontent.com/denysochek/umbrel-community-app-store/main/recrafted-anytype/icon.svg"
+icon: "https://raw.githubusercontent.com/denysochek/umbrel-community-app-store/main/recrafted-anytype-umbrel/icon.svg"
 gallery: []
 path: ""
 defaultPassword: ""
