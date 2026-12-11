@@ -3,8 +3,8 @@ id: "recrafted-anytype"
 name: "Anytype Sync"
 tagline: "Self-hosted Anytype sync node (any-sync-bundle)"
 category: "productivity"
-version: "1.0.0"
-port: 33010
+version: "1.1.0"
+port: 8080
 description: >-
   Self-hosted Anytype synchronization server powered by any-sync-bundle,
   combining the any-sync coordinator, sync nodes, filenode, consensusnode,
@@ -31,6 +31,7 @@ defaultPassword: ""
 submitter: "denysochek"
 submission: "https://github.com/denysochek/umbrel-community-app-store"
 releaseNotes: >-
-  - Initial release of Anytype self-hosted sync server for Umbrel
+  - Added Anytype-styled Web Dashboard (port 8080) with UK/EN localization
+  - Adaptive dark/light theme with manual toggle
+  - One-click client-config.yml download, copy, node status, and storage usage
   - Uses all-in-one ghcr.io/grishy/any-sync-bundle:latest
-  - Configured with TCP port 33010 and UDP port 33020
