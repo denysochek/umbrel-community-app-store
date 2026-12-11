@@ -1,9 +1,9 @@
 manifestVersion: 1
 id: "recrafted-anytype-umbrel"
-name: "Anytype Sync"
+name: "AnySync"
 tagline: "Self-hosted Anytype sync node (any-sync-bundle)"
 category: "productivity"
-version: "1.2.3"
+version: "1.3.0"
 port: 8080
 description: >-
   Self-hosted Anytype synchronization server powered by any-sync-bundle,
@@ -24,14 +24,13 @@ website: "https://tech.anytype.io/how-to/self-hosting"
 dependencies: []
 repo: "https://github.com/grishy/any-sync-bundle"
 support: "https://github.com/grishy/any-sync-bundle/issues"
-icon: "https://raw.githubusercontent.com/denysochek/umbrel-community-app-store/main/recrafted-anytype-umbrel/icon.svg"
+icon: "https://raw.githubusercontent.com/denysochek/umbrel-community-app-store/main/recrafted-anytype-umbrel/icon.png"
 gallery: []
 path: ""
 defaultPassword: ""
 submitter: "denysochek"
 submission: "https://github.com/denysochek/umbrel-community-app-store"
 releaseNotes: >-
-  - Added 6-digit PIN protection button in header
-  - Added QR code generation for client-config.yml
-  - Added Tailscale remote host override for client-config.yml
-  - Anytype-styled Web Dashboard (UK/EN, adaptive dark/light theme)
+  - Renamed app to AnySync with new icon
+  - Added storage usage bar (Notes, Backups, Free space)
+  - Added manual & automatic backup system with Basic, Medium, and Advanced per-day/per-time schedules
